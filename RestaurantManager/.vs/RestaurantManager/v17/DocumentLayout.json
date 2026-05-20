@@ -1,0 +1,423 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\RestaurantManager\\RestaurantManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|e:\\restaurantmanager\\restaurantmanager\\restaurantmanager\\gui\\femployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\femployees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\ffood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\ffood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\floading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\floading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fpaymenthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fpaymenthistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fpay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fnexttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fnexttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\flogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fbackfood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fbackfood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\faddfood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\faddfood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\ftable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\ftable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\faddmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\faddmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\fputtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\fputtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\gui\\flogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\gui\\flogin.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\bus\\clsthucdon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\bus\\clsthucdon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\bus\\clshoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\bus\\clshoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\bus\\clsnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\bus\\clsnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\bus\\clslichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\bus\\clslichsu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\bus\\clskhuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\bus\\clskhuvuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\resources\\c386847a.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\resources\\c386847a.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\resources\\button.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\resources\\button.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\resources\\button-next-icon1.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\resources\\button-next-icon1.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|E:\\RestaurantManager\\RestaurantManager\\restaurantmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05543DBA-C8FE-401D-BFE7-98F34A930B59}|RestaurantManager\\RestaurantManager.csproj|solutionrelative:restaurantmanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fPaymenthistory.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fPaymenthistory.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fPaymenthistory.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fPaymenthistory.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fPaymenthistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:16.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fLoading.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fLoading.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fLoading.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fLoading.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fLoading.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:05.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "fFood.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fFood.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fFood.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fFood.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fFood.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:03:47.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fEmployees.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fEmployees.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fEmployees.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fEmployees.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fEmployees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:10:47.462Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fPay.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fPay.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fPay.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fPay.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fPay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:15.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "fMain.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fMain.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fMain.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fMain.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:06.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "fNextTable.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fNextTable.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fNextTable.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fNextTable.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fNextTable.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:14.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "fLogin.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fLogin.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fLogin.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fLogin.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:31:53.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "fConnect.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fConnect.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fConnect.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fConnect.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fConnect.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:03:40.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "fBackFood.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fBackFood.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fBackFood.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fBackFood.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fBackFood.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:09:01.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "fAddFood.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fAddFood.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fAddFood.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fAddFood.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fAddFood.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:03:28.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fTable.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fTable.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fTable.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fTable.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fTable.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:17.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "fAddMenu.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fAddMenu.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fAddMenu.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fAddMenu.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fAddMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T07:03:33.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "fUpdate.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fUpdate.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fUpdate.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fUpdate.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fUpdate.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:19.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "fPutTable.cs [Design]",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fPutTable.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fPutTable.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fPutTable.cs [Design]",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fPutTable.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:11:18.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "fLogin.Designer.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fLogin.Designer.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\GUI\\fLogin.Designer.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\GUI\\fLogin.Designer.cs",
+              "RelativeToolTip": "RestaurantManager\\GUI\\fLogin.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T06:57:30.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "clsThucDon.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsThucDon.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\BUS\\clsThucDon.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsThucDon.cs",
+              "RelativeToolTip": "RestaurantManager\\BUS\\clsThucDon.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:32:08.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "clsHoaDon.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsHoaDon.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\BUS\\clsHoaDon.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsHoaDon.cs",
+              "RelativeToolTip": "RestaurantManager\\BUS\\clsHoaDon.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:10:36.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "clsNhanVien.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsNhanVien.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\BUS\\clsNhanVien.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsNhanVien.cs",
+              "RelativeToolTip": "RestaurantManager\\BUS\\clsNhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:32:10.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "clsKhuVuc.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsKhuVuc.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\BUS\\clsKhuVuc.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsKhuVuc.cs",
+              "RelativeToolTip": "RestaurantManager\\BUS\\clsKhuVuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:13:23.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "clsLichSu.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsLichSu.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\BUS\\clsLichSu.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\BUS\\clsLichSu.cs",
+              "RelativeToolTip": "RestaurantManager\\BUS\\clsLichSu.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T02:13:24.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "c386847a.png",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Resources\\c386847a.png",
+              "RelativeDocumentMoniker": "RestaurantManager\\Resources\\c386847a.png",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Resources\\c386847a.png",
+              "RelativeToolTip": "RestaurantManager\\Resources\\c386847a.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-03T02:11:43.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Button.png",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Resources\\Button.png",
+              "RelativeDocumentMoniker": "RestaurantManager\\Resources\\Button.png",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Resources\\Button.png",
+              "RelativeToolTip": "RestaurantManager\\Resources\\Button.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-03T02:11:41.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Button-Next-icon1.png",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Resources\\Button-Next-icon1.png",
+              "RelativeDocumentMoniker": "RestaurantManager\\Resources\\Button-Next-icon1.png",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Resources\\Button-Next-icon1.png",
+              "RelativeToolTip": "RestaurantManager\\Resources\\Button-Next-icon1.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-03T02:11:41.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\App.config",
+              "RelativeDocumentMoniker": "RestaurantManager\\App.config",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\App.config",
+              "RelativeToolTip": "RestaurantManager\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-03T02:08:49.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Program.cs",
+              "RelativeDocumentMoniker": "RestaurantManager\\Program.cs",
+              "ToolTip": "E:\\RestaurantManager\\RestaurantManager\\RestaurantManager\\Program.cs",
+              "RelativeToolTip": "RestaurantManager\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T19:55:57.203Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
